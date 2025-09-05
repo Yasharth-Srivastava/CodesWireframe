@@ -1,0 +1,38 @@
+.posts-container{
+    width: 80%;
+    /* background-color: aqua; */
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 0 auto;
+}
+
+.single-post-container{
+    border: 1px solid black;
+    background-color: rgb(197, 197, 197);
+    width: 200px;
+    height: 250px;
+    border-radius: 5px;
+    margin: 12px auto;
+}
+
+.cancel-btn{
+    float: right;
+    margin: 8px;
+    background: none;
+    border: none;
+    color: red;
+}
+
+.post-title{
+    font-size: 22px;
+    margin: 10px auto;
+    padding: 12px;
+}
+
+.post-body{
+    font-size: 18px;
+    padding: 12px;
+    margin: 5px auto;
+}
+

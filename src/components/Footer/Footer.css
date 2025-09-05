@@ -1,0 +1,18 @@
+.footer{
+    /* background-color: bisque; */
+    margin: 0 auto;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.page-no{
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+.active{
+    background-color: skyblue;
+}
